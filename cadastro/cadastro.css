@@ -1,0 +1,132 @@
+/* Página de cadastro - mantém a identidade visual da Cápsula do Tempo */
+.cadastro-header {
+    border-bottom: 1px solid rgba(73, 52, 38, 0.25);
+}
+
+.cadastro-main {
+    min-height: calc(100vh - 90px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 12px 35px;
+}
+
+.cadastro-card {
+    width: min(100%, 500px);
+    padding: 38px 42px;
+    background: rgba(232, 223, 206, 0.76);
+    border: 1px solid rgba(73, 52, 38, 0.25);
+    border-radius: 8px;
+    box-shadow: 0 15px 35px rgba(45, 29, 17, 0.18);
+    backdrop-filter: blur(3px);
+}
+
+.cadastro-card .subtitulo {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.cadastro-card h1 {
+    font-size: 42px;
+    margin: 12px 0 8px;
+    font-weight: bold;
+}
+
+.cadastro-card h1 span {
+    color: #806044;
+}
+
+.cadastro-intro {
+    color: #493426;
+    line-height: 1.6;
+    margin-bottom: 26px;
+}
+
+.cadastro-form .form-label {
+    color: #493426;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.cadastro-form .form-control {
+    background: rgba(245, 232, 211, 0.78);
+    border: 1px solid rgba(73, 52, 38, 0.42);
+    border-radius: 5px;
+    padding: 11px 13px;
+    color: #493426;
+    font-family: Georgia, serif;
+}
+
+.cadastro-form .form-control:focus {
+    border-color: #806044;
+    box-shadow: 0 0 0 0.2rem rgba(128, 96, 68, 0.18);
+}
+
+.cadastro-form .form-control::placeholder {
+    color: rgba(73, 52, 38, 0.58);
+}
+
+.cadastro-form .form-text {
+    color: #806044;
+    font-size: 12px;
+}
+
+.senha-ok { color: #46613a !important; }
+.senha-erro { color: #8a3425 !important; }
+
+.btn-cadastro {
+    width: 100%;
+    padding: 13px 20px;
+    margin-top: 3px;
+}
+
+.btn-cadastro span {
+    margin-left: 8px;
+}
+
+.cadastro-login {
+    text-align: center;
+    margin-top: 22px;
+    color: #493426;
+    font-size: 14px;
+}
+
+.cadastro-login a,
+.voltar-inicio {
+    color: #6e4b2f;
+    font-weight: bold;
+}
+
+.cadastro-login a:hover,
+.voltar-inicio:hover {
+    color: #9b704b;
+}
+
+.voltar-inicio {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.cadastro-frase {
+    margin-top: 24px;
+    color: #806044;
+    font-size: 13px;
+    font-style: italic;
+}
+
+@media (max-width: 500px) {
+    .cadastro-card {
+        padding: 28px 22px;
+    }
+    .cadastro-card h1 {
+        font-size: 34px;
+    }
+    .cadastro-main {
+        padding-top: 25px;
+    }
+}
